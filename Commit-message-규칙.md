@@ -37,5 +37,5 @@ body와 footer는 생략 가능
 
 ***
 
-#### 🔗 참고
+### 🔗 참고
 - [[Git] Commit message 규칙](https://velog.io/@jiheon/Git-Commit-message-%EA%B7%9C%EC%B9%99)
