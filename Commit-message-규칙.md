@@ -35,5 +35,7 @@ body와 footer는 생략 가능
 |refactor|기능에 대한 변화 없는 단순 코드 리팩터링의 경우 (ex, 변수 이름 수정)|
 |test|테스트 코드를 추가하거나 수정한 경우|
 
+***
+
 #### 🔗 참고
 - [[Git] Commit message 규칙](https://velog.io/@jiheon/Git-Commit-message-%EA%B7%9C%EC%B9%99)
