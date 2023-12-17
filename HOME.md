@@ -1,0 +1,1 @@
+[커밋메시지 규칙](https://github.com/IDIOT-s/yes-slave/wiki/Commit-message-%EA%B7%9C%EC%B9%99)
